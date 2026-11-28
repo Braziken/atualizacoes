@@ -1,0 +1,26 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: NovaOS
+Label: NovaOS
+Suite: resolute
+Codename: resolute
+Date: Sat, 28 Nov 2026 11:28:13 UTC
+Architectures: amd64
+Components: main
+Description: Atualizações do NovaOS
+MD5Sum:
+ 1d82e1693f08cb550e786c576de3d254 615 main/binary-amd64/Packages
+ 7d7b5d26592a03615ec28e6f6c550935 446 main/binary-amd64/Packages.gz
+ 1b0cf6ca8b004a03a5b0424d927cda45 528 main/binary-amd64/Packages.xz
+SHA256:
+ 77497a61abb6089fdd1f42c6da72b51b5de8aba9a548701af92046997d9dbab1 615 main/binary-amd64/Packages
+ 2b6e39d958110ef9ee8e4c7786a9e4c7bb05f8be5ee18c89e560424aaf437ca4 446 main/binary-amd64/Packages.gz
+ e90a5f179a44170cf4e655962772118b7bfcec01261dad58f83b2a61fee9fe5c 528 main/binary-amd64/Packages.xz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQR3A1cjU/fALVvrinop/RFzPp7sPAUCawq6zgAKCRAp/RFzPp7s
+PO44AQDpp/d+N9ojHeUjFPHLdVlZbh6/lWKem1YGIiUmpkZxDAD+Ia3dyC+Smpqj
+KPYjPN+eFrBirujXWlk/gUe9b0ifzQ4=
+=8sjt
+-----END PGP SIGNATURE-----
