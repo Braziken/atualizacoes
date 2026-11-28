@@ -69,3 +69,23 @@ Description: NovaOS: apps, visual e ajustes do sistema
  - Loja: cada atualização do NovaOS agora mostra o que mudou, como esta lista.
  - Loja: "Ver detalhes" em Sistema volta a funcionar e mostra cada peça que será atualizada.
 
+Package: novaos
+Version: 0.1+20261128.232304
+Architecture: amd64
+Maintainer: NovaOS <atualizacoes@novaos.invalid>
+Installed-Size: 5440
+Depends: python3
+Filename: pool/main/n/novaos/novaos_0.1+20261128.232304_amd64.deb
+Size: 351584
+MD5sum: 93ecaad02ee74bd3be81a94db01e0188
+SHA1: 5367d5259a8d49649ac385fac0fdcf3f1a09f10b
+SHA256: 69828746c60d80e05d4b33193a4e33fa99b7c5fac3de8512bc9db4049ee6fe7f
+Section: misc
+Priority: optional
+Description: NovaOS: apps, visual e ajustes do sistema
+ Arquivos, Loja, Configurações, barra, menu, barra das janelas, ícones,
+ animação do boot e a fonte de atualizações do NovaOS.
+ Novidades desta versão:
+ - Ao ligar, o computador começa com a área de trabalho limpa, sem reabrir os programas da última vez.
+ - Loja: cada atualização do NovaOS mostra o que mudou, como esta lista, e "Ver detalhes" mostra cada peça.
+
