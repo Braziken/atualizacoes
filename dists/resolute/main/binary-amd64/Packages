@@ -32,3 +32,20 @@ Description: NovaOS: apps, visual e ajustes do sistema
  Arquivos, Loja, Configurações, barra, menu, barra das janelas, ícones,
  animação do boot e a fonte de atualizações do NovaOS.
 
+Package: novaos
+Version: 0.1+20261128.203230
+Architecture: amd64
+Maintainer: NovaOS <atualizacoes@novaos.invalid>
+Installed-Size: 5432
+Depends: python3
+Filename: pool/main/n/novaos/novaos_0.1+20261128.203230_amd64.deb
+Size: 350840
+MD5sum: 56fb769c9db201b2106001b4c67f537b
+SHA1: e3b667d0a25fc368281a2bf2b90a042b0d4c5574
+SHA256: 9731b9a564378bc56888a0ac07de0562557372c719005b0d4e87c9f500b831bc
+Section: misc
+Priority: optional
+Description: NovaOS: apps, visual e ajustes do sistema
+ Arquivos, Loja, Configurações, barra, menu, barra das janelas, ícones,
+ animação do boot e a fonte de atualizações do NovaOS.
+
