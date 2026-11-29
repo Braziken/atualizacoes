@@ -131,3 +131,22 @@ Description: NovaOS: apps, visual e ajustes do sistema
  - Barra: a faixa do canto agora é só um risquinho fino, se ajusta à barra em pé e minimiza as janelas como no Windows. Abrir um app depois não traz as outras janelas de volta.
  - Configurações > Aparência: escolha o estilo dos botões das janelas (fechar, minimizar, maximizar): NovaOS, Windows ou Mac. Vale para todas as janelas, na hora.
 
+Package: novaos
+Version: 0.1+20261129.182918
+Architecture: amd64
+Maintainer: NovaOS <atualizacoes@novaos.invalid>
+Installed-Size: 5508
+Depends: python3
+Filename: pool/main/n/novaos/novaos_0.1+20261129.182918_amd64.deb
+Size: 358456
+MD5sum: 1029a181ecc4dc7185f38ac54ceedf59
+SHA1: 0c053453ae6ac1a0efb36b1f7c07df174fbd76f8
+SHA256: 9c8a2604eff4133f03a819901e778071a5b67634e60b1e60d0aa2f260c58c258
+Section: misc
+Priority: optional
+Description: NovaOS: apps, visual e ajustes do sistema
+ Arquivos, Loja, Configurações, barra, menu, barra das janelas, ícones,
+ animação do boot e a fonte de atualizações do NovaOS.
+ Novidades desta versão:
+ - Botões das janelas no estilo Mac: as bolinhas ficam no canto direito em todas as janelas, igual nos apps do NovaOS.
+
