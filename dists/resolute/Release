@@ -2,15 +2,15 @@ Origin: NovaOS
 Label: NovaOS
 Suite: resolute
 Codename: resolute
-Date: Sat, 28 Nov 2026 23:25:01 UTC
+Date: Sun, 29 Nov 2026 17:36:15 UTC
 Architectures: amd64
 Components: main
 Description: Atualizações do NovaOS
 MD5Sum:
- 57a142266b47ca6aefe3cd1c3f7f5482 3520 main/binary-amd64/Packages
- 5c54119ff7bec4336ffc8de98219632d 1105 main/binary-amd64/Packages.gz
- 859186747c4694bc7fad9f91dd49a612 1152 main/binary-amd64/Packages.xz
+ a363779c11029dd508224eb951e2bd36 4533 main/binary-amd64/Packages
+ 1e7bf8a7add944d1166cdd2abf77391f 1394 main/binary-amd64/Packages.gz
+ 33dc43c5954178c01518431dfa3105b4 1428 main/binary-amd64/Packages.xz
 SHA256:
- 870fc7f3b23045d2a6e13b7d0e74be080b85f7272b270901a93aa380470040bb 3520 main/binary-amd64/Packages
- 6068a29fbb358f69c947f2668add1535c4481bbbe4d07024d7a80d7c80978e84 1105 main/binary-amd64/Packages.gz
- ea6b676afb8c1ce6dd18390436098a72923c35ae9b0e41d11e9de017731b902b 1152 main/binary-amd64/Packages.xz
+ 76265f4d85c509fc179522d12c8e7ec1005727d34e5fb020f1881b3c08f0d040 4533 main/binary-amd64/Packages
+ 9e444b7449a3e82b37bb107f7ae293cf2c70b4962d92defda3f420ed6975e0a3 1394 main/binary-amd64/Packages.gz
+ ffa05cae5ca7f28d120fb0f90f417685068e80565ec10da9268794277e96fad6 1428 main/binary-amd64/Packages.xz

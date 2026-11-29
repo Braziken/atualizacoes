@@ -89,3 +89,24 @@ Description: NovaOS: apps, visual e ajustes do sistema
  - Ao ligar, o computador começa com a área de trabalho limpa, sem reabrir os programas da última vez.
  - Loja: cada atualização do NovaOS mostra o que mudou, como esta lista, e "Ver detalhes" mostra cada peça.
 
+Package: novaos
+Version: 0.1+20261129.173539
+Architecture: amd64
+Maintainer: NovaOS <atualizacoes@novaos.invalid>
+Installed-Size: 5484
+Depends: python3
+Filename: pool/main/n/novaos/novaos_0.1+20261129.173539_amd64.deb
+Size: 353372
+MD5sum: 64ec8956fc1dd57e402744d3a1f24061
+SHA1: 01688b5bb932e2180138ba58d5836fb65dfa0a5d
+SHA256: 0986ba3f4f2e4f2dfae8b97bfe63e44109d3a7a10e15a3fde53f4d206cd93e29
+Section: misc
+Priority: optional
+Description: NovaOS: apps, visual e ajustes do sistema
+ Arquivos, Loja, Configurações, barra, menu, barra das janelas, ícones,
+ animação do boot e a fonte de atualizações do NovaOS.
+ Novidades desta versão:
+ - Barra: faixa no canto direito, depois do relógio. Um clique mostra a área de trabalho e outro traz as janelas de volta, como no Windows.
+ - Loja: a página de cada app mostra quando ele foi atualizado pela última vez.
+ - Barra: passar o mouse num app aberto mostra a miniatura das janelas, como no Windows. Clique na miniatura para ir à janela ou no X para fechar.
+
