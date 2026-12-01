@@ -150,3 +150,44 @@ Description: NovaOS: apps, visual e ajustes do sistema
  Novidades desta versão:
  - Botões das janelas no estilo Mac: as bolinhas ficam no canto direito em todas as janelas, igual nos apps do NovaOS.
 
+Package: novaos
+Version: 0.1+20261201.201827
+Architecture: amd64
+Maintainer: NovaOS <atualizacoes@novaos.invalid>
+Installed-Size: 94344
+Depends: python3, libpolkit-qt6-1-1, qml6-module-qtquick-pdf
+Filename: pool/main/n/novaos/novaos_0.1+20261201.201827_amd64.deb
+Size: 4973912
+MD5sum: 5ea92d06ce3b4f3a527323b369f1eedf
+SHA1: 2bba406825211211fd0af9ef79a9287cffbadece
+SHA256: bccc25bd9bb359a99240e9b6a4d10a19b7231494e083f92b75e4d64af2823f63
+Section: misc
+Priority: optional
+Description: NovaOS: apps, visual e ajustes do sistema
+ Arquivos, Loja, Configurações, barra, menu, barra das janelas, ícones,
+ animação do boot e a fonte de atualizações do NovaOS.
+ Novidades desta versão:
+ - Botões no estilo Mac um pouco maiores
+ - Ícones no estilo Windows 11 (Configurações > Personalização > Aparência > Ícones)
+ - Texto mais nítido na tela
+ - Configurações: Armazenamento para liberar espaço
+ - Economia de bateria automática e modo de energia no painel rápido
+ - Acessibilidade, Atalhos e Teclado virtual feitos no próprio Configurações
+ - Instalar fontes com dois cliques
+ - Janelas como no Windows 11: layouts de encaixe no botão maximizar (e Win+Z), assistente de encaixe, Win+setas, Alt+Tab e Win+Tab novos
+ - Nova ferramenta Recorte: Win+Shift+S ou Print para recortar a tela, com editor de caneta, marca-texto e cortar
+ - Relógio da barra com notificações agrupadas e calendário, como no Windows (Win+N)
+ - Ícones da barra mostram o progresso de downloads e o número de mensagens não lidas
+ - Arquivos: painel de visualização (Alt+P) e abas que dá para arrastar
+ - Arquivos: cópia com andamento, pausa e pergunta quando o arquivo já existe, como no Windows
+ - Arquivos: janela "Abrir com" própria, com "Sempre" e "Só uma vez"
+ - Tela de bloqueio e de login no estilo do Windows
+ - Pedido de senha de administrador no estilo do Windows
+ - A carteira de senhas não pede mais senha
+ - Win+V: histórico da área de transferência com fixar e limpar, como no Windows
+ - Win+.: painel de emojis, kaomojis e símbolos
+ - Win+X e botão direito no Iniciar: menu rápido
+ - Botão direito na área de trabalho com o menu do Windows 11
+ - Alt+F4 na área de trabalho abre a janela de desligar
+ - Apps novos do NovaOS: Calculadora, Bloco de notas, Fotos, Leitor de PDF e Compactador
+
