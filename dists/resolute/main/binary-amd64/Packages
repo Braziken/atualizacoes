@@ -191,3 +191,22 @@ Description: NovaOS: apps, visual e ajustes do sistema
  - Alt+F4 na área de trabalho abre a janela de desligar
  - Apps novos do NovaOS: Calculadora, Bloco de notas, Fotos, Leitor de PDF e Compactador
 
+Package: novaos
+Version: 0.1+20261201.235457
+Architecture: amd64
+Maintainer: NovaOS <atualizacoes@novaos.invalid>
+Installed-Size: 94380
+Depends: python3, libpolkit-qt6-1-1, qml6-module-qtquick-pdf
+Filename: pool/main/n/novaos/novaos_0.1+20261201.235457_amd64.deb
+Size: 4975928
+MD5sum: 43939be9344b165fe758f724825de9e2
+SHA1: 262f5c52bf8d254ac0c01bc25c834869c30f13da
+SHA256: 567d493f802cdae461d8831fbfb0137ef2ff81771a2b63411dcb2d5d648299f8
+Section: misc
+Priority: optional
+Description: NovaOS: apps, visual e ajustes do sistema
+ Arquivos, Loja, Configurações, barra, menu, barra das janelas, ícones,
+ animação do boot e a fonte de atualizações do NovaOS.
+ Novidades desta versão:
+ - Escolha qualquer pacote de ícones em Personalização > Aparência > Ícones, baixe outros (Yaru, elementary, Numix e mais) ou adicione um baixado da internet
+
