@@ -210,3 +210,31 @@ Description: NovaOS: apps, visual e ajustes do sistema
  Novidades desta versão:
  - Escolha qualquer pacote de ícones em Personalização > Aparência > Ícones, baixe outros (Yaru, elementary, Numix e mais) ou adicione um baixado da internet
 
+Package: novaos
+Version: 0.1+20261202.010745
+Architecture: amd64
+Maintainer: NovaOS <atualizacoes@novaos.invalid>
+Installed-Size: 94584
+Depends: python3, libpolkit-qt6-1-1, qml6-module-qtquick-pdf
+Filename: pool/main/n/novaos/novaos_0.1+20261202.010745_amd64.deb
+Size: 4998164
+MD5sum: 0c785e682ab3bd62e759c5cd261a0651
+SHA1: edfc71d004e758658dc05d41521ec1fdd8698c43
+SHA256: 164186b4fee524c1675d3532bb3b474e5b0198dbda1d77a4ad0ebab08d0c437c
+Section: misc
+Priority: optional
+Description: NovaOS: apps, visual e ajustes do sistema
+ Arquivos, Loja, Configurações, barra, menu, barra das janelas, ícones,
+ animação do boot e a fonte de atualizações do NovaOS.
+ Novidades desta versão:
+ - Os ícones da Loja, do Arquivos e do Gerenciador de tarefas não somem mais ao trocar o pacote de ícones (por exemplo, para o Breeze)
+ - Sem sons do sistema (volume, conectar pendrive ou carregador, lixeira, avisos): só as notificações tocam som
+ - Na Loja, o app instalado mostra os botões Desinstalar e Abrir
+ - Loja de ícones em Personalização > Aparência: milhares de pacotes da comunidade, com prévia, busca e instalação com um clique
+ - As telas de configuração do KDE agora abrem as Configurações do NovaOS na página certa, para ninguém bagunçar o visual sem querer
+ - Novo botão "Restaurar o visual do NovaOS" em Aparência, para quando outra tela mudar o tema
+ - Configurações novas: VPN e Proxy (em Rede), Apps por tipo de arquivo, Reprodução automática, Fontes e um interruptor "Sons do sistema" em Som
+ - Configurações novas: Multitarefa (encaixar janelas, Alt+Tab, áreas de trabalho, cantos da tela), Área de transferência, Pesquisar arquivos e Histórico de atividades
+ - Rolagem do touchpad mais calma, parecida com a do Windows (no Chrome, Telegram e outros apps); dá para ajustar em Configurações > Touchpad
+ - Mesa digitalizadora e Controles de jogo refeitos nas Configurações do NovaOS (com teste ao vivo dos botões e analógicos do controle)
+
