@@ -238,3 +238,24 @@ Description: NovaOS: apps, visual e ajustes do sistema
  - Rolagem do touchpad mais calma, parecida com a do Windows (no Chrome, Telegram e outros apps); dá para ajustar em Configurações > Touchpad
  - Mesa digitalizadora e Controles de jogo refeitos nas Configurações do NovaOS (com teste ao vivo dos botões e analógicos do controle)
 
+Package: novaos
+Version: 0.1+20261203.145438
+Architecture: amd64
+Maintainer: NovaOS <atualizacoes@novaos.invalid>
+Installed-Size: 94612
+Depends: python3, libpolkit-qt6-1-1, qml6-module-qtquick-pdf
+Filename: pool/main/n/novaos/novaos_0.1+20261203.145438_amd64.deb
+Size: 5000760
+MD5sum: dd48c6949b76df6b2afafa42766006ad
+SHA1: bcfdab854041ff9e85b964c98e351dfe128d22cb
+SHA256: 5cfdcad9e71896aa4bdf77ff8b6194e1d169daad5ede3a187487f10a4fc775db
+Section: misc
+Priority: optional
+Description: NovaOS: apps, visual e ajustes do sistema
+ Arquivos, Loja, Configurações, barra, menu, barra das janelas, ícones,
+ animação do boot e a fonte de atualizações do NovaOS.
+ Novidades desta versão:
+ - Loja de ícones: corrigido o erro ao instalar vários pacotes (Win11, We10X, BigSur, Breeze Chameleon e outros)
+ - Loja de ícones: página do pacote com a descrição completa, botão de traduzir, informações (atualização, licença, downloads) e escolha da versão de cor
+ - Aparência > Ícones: agora dá para remover também os pacotes que vêm com o sistema (e trazer de volta)
+
