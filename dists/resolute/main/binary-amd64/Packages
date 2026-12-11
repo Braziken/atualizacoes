@@ -259,3 +259,28 @@ Description: NovaOS: apps, visual e ajustes do sistema
  - Loja de ícones: página do pacote com a descrição completa, botão de traduzir, informações (atualização, licença, downloads) e escolha da versão de cor
  - Aparência > Ícones: agora dá para remover também os pacotes que vêm com o sistema (e trazer de volta)
 
+Package: novaos
+Version: 0.1+20261211.113316
+Architecture: amd64
+Maintainer: NovaOS <atualizacoes@novaos.invalid>
+Installed-Size: 94764
+Depends: python3, libpolkit-qt6-1-1, qml6-module-qtquick-pdf
+Filename: pool/main/n/novaos/novaos_0.1+20261211.113316_amd64.deb
+Size: 5007068
+MD5sum: a32555faf079155580fa39a08dccb455
+SHA1: 0577c1b445b4998937ca956ebe2eb39fdb6e9e85
+SHA256: 8a561c8a7d3be3dac725e1d7824b47f216b6be6f83c05ce1d20356aef8d95b2c
+Section: misc
+Priority: optional
+Description: NovaOS: apps, visual e ajustes do sistema
+ Arquivos, Loja, Configurações, barra, menu, barra das janelas, ícones,
+ animação do boot e a fonte de atualizações do NovaOS.
+ Novidades desta versão:
+ - Arquivos, Loja e Gerenciador de Tarefas agora mudam de ícone junto com o pacote de ícones escolhido
+ - Se uma atualização impedir o computador de ligar, o NovaOS volta sozinho para a versão anterior
+ - As atualizações do sistema baixam enquanto você usa e são instaladas ao desligar ou reiniciar
+ - Alt+F4: com atualizações prontas, dá para escolher "Desligar sem atualizar"
+ - Peças essenciais do sistema não podem mais ser removidas por engano, nem pelo terminal
+ - Menos programas ligam junto com o computador, e um programa travado não segura mais o desligamento
+ - Corrigido: a janela de desligar do Alt+F4 que não abria
+
