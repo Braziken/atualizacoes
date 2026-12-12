@@ -284,3 +284,24 @@ Description: NovaOS: apps, visual e ajustes do sistema
  - Menos programas ligam junto com o computador, e um programa travado não segura mais o desligamento
  - Corrigido: a janela de desligar do Alt+F4 que não abria
 
+Package: novaos
+Version: 0.1+20261212.174209
+Architecture: amd64
+Maintainer: NovaOS <atualizacoes@novaos.invalid>
+Installed-Size: 94768
+Depends: python3, libpolkit-qt6-1-1, qml6-module-qtquick-pdf
+Filename: pool/main/n/novaos/novaos_0.1+20261212.174209_amd64.deb
+Size: 5008368
+MD5sum: dd3dead708c4e24443215d1596af89ea
+SHA1: 48316127c8c6db25ffa28beeec3af4666bb1fb12
+SHA256: b3855ff3039c4ad735ac0b903665a721c791ed8f1fc9222114b3f97803ff7d81
+Section: misc
+Priority: optional
+Description: NovaOS: apps, visual e ajustes do sistema
+ Arquivos, Loja, Configurações, barra, menu, barra das janelas, ícones,
+ animação do boot e a fonte de atualizações do NovaOS.
+ Novidades desta versão:
+ - Corrigido: o relógio fora do lugar depois de trocar a barra para dock e voltar
+ - Dock: o relógio vai para a faixa de cima, numa linha só, como no Mac
+ - Barra com vidro mais transparente, e o desfoque volta sozinho quando a placa de vídeo passa a funcionar
+
