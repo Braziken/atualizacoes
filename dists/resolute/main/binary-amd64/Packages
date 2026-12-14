@@ -305,3 +305,55 @@ Description: NovaOS: apps, visual e ajustes do sistema
  - Dock: o relógio vai para a faixa de cima, numa linha só, como no Mac
  - Barra com vidro mais transparente, e o desfoque volta sozinho quando a placa de vídeo passa a funcionar
 
+Package: novaos
+Version: 0.1+20261214.125311
+Architecture: amd64
+Maintainer: NovaOS <atualizacoes@novaos.invalid>
+Installed-Size: 222180
+Depends: python3, libpolkit-qt6-1-1, qml6-module-qtquick-pdf, 7zip, libarchive-tools
+Filename: pool/main/n/novaos/novaos_0.1+20261214.125311_amd64.deb
+Size: 11789920
+MD5sum: 6edb2bac414d010d43cd2a964512297a
+SHA1: e93e5d0b6f57cadad2b65717f7fb7455259440b7
+SHA256: f9b128b4bfd0f5ac7dc0fb5ddd6cf690f940ca42ae123f484a200737418c9070
+Section: misc
+Priority: optional
+Description: NovaOS: apps, visual e ajustes do sistema
+ Arquivos, Loja, Configurações, barra, menu, barra das janelas, ícones,
+ animação do boot e a fonte de atualizações do NovaOS.
+ Novidades desta versão:
+ - - Correção: trocar entre dock e barra completa podia deixar duas faixas em cima, uma vazia cobrindo a outra
+ - - Correção: escolher o modo claro às vezes não mudava as cores dos painéis e menus
+ - - Categorias do menu de apps sempre em português
+ - - Item escolhido nas listas laterais (Configurações, Arquivos, Loja, Tarefas) com fundo suave na cor de destaque
+ - - Botões da barra, do menu de apps e da área de status com fundo fosco ao passar o mouse e ao apertar
+ - - Barras e docks de vidro fosco claro (sem sombra embaixo da dock flutuante e sem degrau na faixa de cima)
+ - - Ícones coloridos no estilo do Windows 11 nas Configurações, no Arquivos e nas demais telas do sistema
+ - - Pastas amarelas novas em todo o sistema, com desenho próprio em Downloads, Documentos, Imagens, Músicas, Vídeos e Área de trabalho
+ - - Removida a opção de barra "Dock (como no Mac)" das Configurações
+ - - Janelinhas da barra (painel rápido, calendário, menu) soltas da borda da tela também na barra completa
+ - - Arquivos e Bloco de notas: o X de fechar aba agora é o mesmo X do botão que fecha a janela
+ - - Ícone de rede por cabo na barra: tela com o cabo, como no Windows
+ - - Arquivos: com muitas abas abertas aparecem setas dos lados para rolar, como no Windows (a roda do mouse também rola)
+ - - Seta do mouse nova: a mesma do Linux Mint (Bibata Modern Classic, preta e arredondada)
+ - - Configurações: "Barra" agora se chama "Barra de tarefas", como no Windows
+ - - Bloco de notas refeito em C++: abre mais rápido e gasta menos memória (mesma tela de antes)
+ - - Desinstalados a calculadora e o editor de texto do KDE (KCalc e Kate): ficam a Calculadora e o Bloco de notas do NovaOS. A atualização remove de vez os apps que o NovaOS substituiu
+ - - Bloco de notas: com muitas abas aparecem setas dos lados para rolar, e o botão de nova aba não fica mais em cima do minimizar
+ - - Calculadora refeita em C++: abre mais rápido e gasta menos memória (mesma tela e mesmas contas de antes)
+ - - Compactador refeito em C++: abre mais rápido e gasta menos memória (mesma tela de antes)
+ - - Desinstalado o Ark (compactador do KDE): fica o Compactador do NovaOS
+ - - Correção: arquivos .tar.gz, .tar.xz e parecidos não abriam no Compactador em alguns computadores (faltava o bsdtar)
+ - - Recorte (captura de tela) refeito em C++: abre mais rápido e gasta menos memória (mesmas telas de antes)
+ - - Loja de Apps refeita em C++: abre mais rápido e gasta menos memória (mesmas telas de antes)
+ - - Correção: em alguns computadores a Loja e as Configurações ofereciam remover os apps do próprio NovaOS (Calculadora, Bloco de notas...), o que tiraria o sistema todo. Agora eles nunca podem ser removidos
+ - - Arquivos refeito em C++: abre e lista as pastas mais rápido e gasta menos memória (mesmas telas de antes)
+ - - Correção: arquivos .tar.gz, .tar.xz e parecidos abriam no Arquivos como um .tar dentro de outro e "Extrair aqui" deixava um .tar na pasta; agora abrem e extraem direto
+ - - Correção: depois de remover um app do KDE, o atalho dele com nome do NovaOS (ex.: "Editor de Texto") ainda aparecia no "Abrir com"
+ - - Configurações refeitas em C++: abrem mais rápido e gastam menos memória (mesmas telas de antes)
+ - - Correção: em Atalhos de teclado, gravar de novo a tecla que o atalho já usava dizia que ela estava "em uso" pelo próprio atalho
+ - - Correção: a página de VPN podia ficar travada em "ocupada" quando a importação falhava, e a cópia do arquivo da VPN (com a chave) ficava esquecida em /tmp; agora ela é apagada no fim
+ - - O comando novaos-tema (troca entre claro e escuro, usado pelo painel rápido) agora é em C++
+ - - Gerenciador de tarefas refeito em C++: lê os processos direto do sistema, abre mais rápido e gasta menos (mesmas telas de antes)
+ - - A atualização apaga as sobras dos apps antigos em Python que viraram C++
+
