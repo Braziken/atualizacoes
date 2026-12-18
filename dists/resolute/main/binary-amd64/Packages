@@ -357,3 +357,35 @@ Description: NovaOS: apps, visual e ajustes do sistema
  - - Gerenciador de tarefas refeito em C++: lê os processos direto do sistema, abre mais rápido e gasta menos (mesmas telas de antes)
  - - A atualização apaga as sobras dos apps antigos em Python que viraram C++
 
+Package: novaos
+Version: 0.1+20261218.004622
+Architecture: amd64
+Maintainer: NovaOS <atualizacoes@novaos.invalid>
+Installed-Size: 313116
+Depends: python3, libpolkit-qt6-1-1, libqt6sql6-sqlite, libqtermwidget6-2, libqt6keychain1, libkf6syntaxhighlighting6, openssh-client, qml6-module-qtquick-pdf, 7zip, libarchive-tools
+Filename: pool/main/n/novaos/novaos_0.1+20261218.004622_amd64.deb
+Size: 17347160
+MD5sum: 581ac9d7ff7aea090ffe5192e727495e
+SHA1: c6da992fc1f9c26df19f866b880c5089f1a70511
+SHA256: 98bc169ac9898fa535b5381df0d3df192c7a5fd1f20e3cb4e019860061ac8a9a
+Section: misc
+Priority: optional
+Description: NovaOS: apps, visual e ajustes do sistema
+ Arquivos, Loja, Configurações, barra, menu, barra das janelas, ícones,
+ animação do boot e a fonte de atualizações do NovaOS.
+ Novidades desta versão:
+ - - Correção: a calculadora, o editor de texto e o compactador do KDE não saíam na primeira atualização; agora saem assim que o computador liga
+ - - Configurações → Mouse: agora dá para escolher o estilo do cursor (arredondada preta ou branca, pontuda preta ou branca, KDE, GNOME), com prévia de cada um, como no Windows
+ - - Fotos refeito em C++: abre mais rápido e gasta menos memória (mesma tela de antes)
+ - - Leitor de PDF, Fontes, Desligar, Boas-vindas e o painel de emojis e área de transferência (Win+. e Win+V) refeitos em C++: abrem mais rápido e gastam menos memória (mesmas telas de antes). Agora todos os apps do NovaOS são em C++
+ - - Terminal novo: guarda seus servidores (SSH), entra com chave de acesso ou com a senha guardada na Carteira do KDE, avisa se a impressão digital do servidor mudar, mostra os arquivos do servidor (enviar, baixar, renomear, apagar) e tem um editor de código que salva direto no servidor. Abas, tela dividida e lista lateral que fecha
+ - - Saiu o leitor de PDF do KDE (Okular), que aparecia repetido no menu; fica o Leitor de PDF do NovaOS
+ - - Menu de apps em tela cheia, como no GNOME: busca no alto, Fixados ou Todos os apps e uma grade grande de ícones; a barra de baixo continua à vista
+ - - Saíram o visualizador de imagens do KDE (Gwenview) e o terminal do KDE (Konsole), que apareciam repetidos no menu; ficam o Fotos e o Terminal do NovaOS, que agora é o terminal padrão (menu, Arquivos e área de trabalho)
+ - - Painel rápido: botão de desligar ao lado da engrenagem; um clique abre um menu em cima dele com Bloquear, Suspender, Sair da conta, Reiniciar e Desligar (com as opções de atualizar quando há atualização pronta)
+ - - Menu de apps em tela cheia: o fundo agora é o papel de parede desfocado (os apps ficam fáceis de ver); a grade cobre a tela inteira por trás da barra de tarefas e não aparece mais como um app aberto na barra
+ - - Correção: ao trocar a cor de destaque, a barra e o painel rápido ficavam com a cor antiga até reiniciar; e ao trocar entre tema claro e escuro a cor escolhida voltava para o azul
+ - - Gerenciador de Tarefas: saiu a página "Dados do PC" (ficava repetida). Os detalhes do computador (placa-mãe, processador, memória, telas, rede, som, bateria, USB) agora ficam em Configurações → Sistema → Sobre → Ver todos os detalhes, com o botão "Copiar tudo"
+ - - Nova página Kernel (Configurações → Avançado → Kernel): ver o kernel em uso, escolher com qual ligar (volta sozinho se não ligar), instalar Hardware recente, Baixa latência e kernels de terceiros conhecidos (XanMod, Liquorix, Zabbly), e mostrar a lista de kernels ao ligar
+ - - Boas-vindas: os pontinhos que mostram em qual passo você está foram para o centro, no alto da janela
+
