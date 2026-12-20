@@ -413,3 +413,26 @@ Description: NovaOS: apps, visual e ajustes do sistema
  - - Correção: digitar exit no Terminal agora fecha a aba (ou a janela, se for a última). Antes ela ficava parada
  - - Novidade em teste: barra de tarefas, menu, avisos e área de trabalho novos, feitos pelo NovaOS, que usam bem menos memória. Vêm desligados. Para experimentar: Configurações > Personalização > Barra de tarefas > "Barra e área de trabalho novas". Dá para voltar à antiga no mesmo lugar
 
+Package: novaos
+Version: 0.1+20261220.165049
+Architecture: amd64
+Maintainer: NovaOS <atualizacoes@novaos.invalid>
+Installed-Size: 242456
+Depends: python3, libpolkit-qt6-1-1, libqt6sql6-sqlite, libqtermwidget6-2, libqt6keychain1, libkf6syntaxhighlighting6, openssh-client, qml6-module-qtquick-pdf, 7zip, libarchive-tools, libsqlite3-0, libpulse0, libxkbcommon0, libkf6windowsystem6
+Filename: pool/main/n/novaos/novaos_0.1+20261220.165049_amd64.deb
+Size: 17606632
+MD5sum: ca7020e426a01e4483aeab8ec6f77651
+SHA1: 85b0408cdf40a7bb32c669945901f5209e27c42e
+SHA256: 979e8fcaa95a4037eea0afe382b6c8b8f511dda651f5ecfbf89ed36b16e2b897
+Section: misc
+Priority: optional
+Description: NovaOS: apps, visual e ajustes do sistema
+ Arquivos, Loja, Configurações, barra, menu, barra das janelas, ícones,
+ animação do boot e a fonte de atualizações do NovaOS.
+ Novidades desta versão:
+ - Terminal: a rolagem do touchpad ficou na velocidade certa, uma linha por altura de linha (antes andava umas 5 vezes mais rápido). A roda do mouse não mudou
+ - Terminal: o zoom com Ctrl no touchpad não dispara mais
+ - Bloco de notas, PDF e Fotos: Ctrl com dois dedos no touchpad agora muda o zoom
+ - Arquivos e Bloco de notas: com muitas abas, dois dedos sobre elas no touchpad agora as movem
+ - A janela de escolher arquivos, salvar e escolher pasta agora é a do NovaOS, com miniaturas e busca, também no Telegram e nos outros apps que usam a do sistema
+
