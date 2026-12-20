@@ -389,3 +389,27 @@ Description: NovaOS: apps, visual e ajustes do sistema
  - - Nova página Kernel (Configurações → Avançado → Kernel): ver o kernel em uso, escolher com qual ligar (volta sozinho se não ligar), instalar Hardware recente, Baixa latência e kernels de terceiros conhecidos (XanMod, Liquorix, Zabbly), e mostrar a lista de kernels ao ligar
  - - Boas-vindas: os pontinhos que mostram em qual passo você está foram para o centro, no alto da janela
 
+Package: novaos
+Version: 0.1+20261220.033704
+Architecture: amd64
+Maintainer: NovaOS <atualizacoes@novaos.invalid>
+Installed-Size: 242148
+Depends: python3, libpolkit-qt6-1-1, libqt6sql6-sqlite, libqtermwidget6-2, libqt6keychain1, libkf6syntaxhighlighting6, openssh-client, qml6-module-qtquick-pdf, 7zip, libarchive-tools, libsqlite3-0, libpulse0, libxkbcommon0
+Filename: pool/main/n/novaos/novaos_0.1+20261220.033704_amd64.deb
+Size: 17561364
+MD5sum: 87ea1df386e8f02d7596220191ca73de
+SHA1: db2230908c7cb2057aedb4e9d2354cd8658a6616
+SHA256: 70c6c6f8e3d90df3ca93f9da6c0bd8b348d08a46b73a79aad7baa1ae503ab22f
+Section: misc
+Priority: optional
+Description: NovaOS: apps, visual e ajustes do sistema
+ Arquivos, Loja, Configurações, barra, menu, barra das janelas, ícones,
+ animação do boot e a fonte de atualizações do NovaOS.
+ Novidades desta versão:
+ - - Correção: apps AppImage instalados agora aparecem com o ícone certo no menu, e quando um deles não consegue abrir o NovaOS mostra o motivo (antes não acontecia nada). Os que já estavam instalados são consertados sozinhos ao entrar na conta
+ - - Correção: apps AppImage que ficavam rodando sem mostrar a janela (como o OpenBot) agora são reabertos sozinhos no modo compatível; o NovaOS lembra a escolha. O atalho repetido que alguns deles criam no menu fica escondido
+ - - Novidade: dois conjuntos de ícones próprios do NovaOS, Liquid Glass (o padrão) e Flat Premium. Escolha em Configurações > Personalização > Aparência. Os pacotes antigos que vinham com o sistema saíram da lista; os que você baixou continuam
+ - - Novidade: Firefox, Chrome e os outros apps que você instalar ganham sozinhos um fundo no mesmo formato dos ícones do NovaOS. Dá para desligar em Configurações > Personalização > Aparência
+ - - Correção: digitar exit no Terminal agora fecha a aba (ou a janela, se for a última). Antes ela ficava parada
+ - - Novidade em teste: barra de tarefas, menu, avisos e área de trabalho novos, feitos pelo NovaOS, que usam bem menos memória. Vêm desligados. Para experimentar: Configurações > Personalização > Barra de tarefas > "Barra e área de trabalho novas". Dá para voltar à antiga no mesmo lugar
+
