@@ -436,3 +436,23 @@ Description: NovaOS: apps, visual e ajustes do sistema
  - Arquivos e Bloco de notas: com muitas abas, dois dedos sobre elas no touchpad agora as movem
  - A janela de escolher arquivos, salvar e escolher pasta agora é a do NovaOS, com miniaturas e busca, também no Telegram e nos outros apps que usam a do sistema
 
+Package: novaos
+Version: 0.1+20261220.201434
+Architecture: amd64
+Maintainer: NovaOS <atualizacoes@novaos.invalid>
+Installed-Size: 245152
+Depends: python3, libpolkit-qt6-1-1, libqt6sql6-sqlite, libqtermwidget6-2, libqt6keychain1, libkf6syntaxhighlighting6, openssh-client, qml6-module-qtquick-pdf, 7zip, libarchive-tools, libsqlite3-0, libpulse0, libxkbcommon0, libkf6windowsystem6, libmpv2
+Recommends: yt-dlp
+Filename: pool/main/n/novaos/novaos_0.1+20261220.201434_amd64.deb
+Size: 18159344
+MD5sum: 7c0fc21692c2f48d7d75c2a0eb14df18
+SHA1: 292f88dffc4759780715939e31b71240f1f41683
+SHA256: 767bf80dbc285bb3f7a39f0dbd70479f2fcd83a9810bc21d43f26b4d315510f7
+Section: misc
+Priority: optional
+Description: NovaOS: apps, visual e ajustes do sistema
+ Arquivos, Loja, Configurações, barra, menu, barra das janelas, ícones,
+ animação do boot e a fonte de atualizações do NovaOS.
+ Novidades desta versão:
+ - App novo: Player, para vídeos, com as funções do MPC-HC (o player do K-Lite) e visual de vidro fosco.
+
